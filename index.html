@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ことは帖の引き継ぎ｜京ふれーず</title>
+<style>
+*{box-sizing:border-box}
+body{background:radial-gradient(ellipse at top right,#fff3ce,transparent 60%),#e0ece4;margin:0;padding:5vh 16px;color:#233d3c;font:16px/1.8 system-ui,sans-serif;min-height:100vh}
+main{max-width:32rem;margin:auto;background:#fff9ed;border-radius:24px;padding:clamp(18px,5vw,36px);box-shadow:0 8px 32px #39522b14}
+b{background:#953c32;border-radius:8px;padding:6px 10px;color:white;font:700 15px serif;letter-spacing:.15em}
+h1{font:700 clamp(22px,5vw,30px)/1.45 "Yu Mincho",serif;margin:24px 0 12px}
+button,a{border-radius:24px;border:1px solid #285651;color:#285651;background:transparent;display:block;text-align:center;width:100%;font:inherit;padding:10px 8px;cursor:pointer;margin:12px 0}
+button:first-of-type{background:#285651;color:white}
+small{display:block;color:#60534a;margin-top:20px}
+[hidden]{display:none}
+</style>
+<main>
+<b>京ふれーず</b>
+<h1>ことは帖の引き継ぎ</h1>
+<p id="state" role="status">旧サイトを使っていたブラウザで開いてください。</p>
+<section hidden id="actions">
+<p>保存札・復習札・検定の最高点・着せ替えをコピーします。元の記録は消えません。</p>
+<button hidden id="copy" type="button">新しい京ふれーずへ送る</button>
+<button id="download" type="button">ファイルに保存</button>
+<small>別のブラウザや端末では、ファイルを保存してから移行先の「ことは帖」→「バックアップ・引き継ぎ」で読み込んでください。</small>
+</section>
+<small>記録はブラウザ内で扱います。サーバーには送信しません。</small>
+</main>
+<script src="./transfer.js" defer></script>
+</html>
